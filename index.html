@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Complaint Logging System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Complaint Logging System</h1>
+  
+  <form id="complaintForm">
+    <input type="text" id="name" placeholder="Your Name" required><br>
+    <input type="email" id="email" placeholder="Your Email" required><br>
+    <input type="text" id="type" placeholder="Complaint Type" required><br>
+    <textarea id="description" placeholder="Complaint Description" required></textarea><br>
+    <button type="submit">Submit Complaint</button>
+  </form>
+
+  <h2>All Complaints</h2>
+  <div id="complaintsList"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
